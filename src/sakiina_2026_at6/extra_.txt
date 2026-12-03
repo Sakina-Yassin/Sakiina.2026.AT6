@@ -1,0 +1,13 @@
+UserInputValidator is a class to validate user input.
+
+It contains 2 methods:
+- validate_user_input
+  This method takes a list of strings and returns a new list of integers of each of the strings
+  representing a valid integer. It does this by creating a new list[int], looping over the
+  input list, casting each value to an integer and if that doesn't throw an exception, adding
+  it to the list to return IF >=0. Then it returns the result (list of integers)
+- show_validation_message
+  Takes a the input (list[str]) and result (list[int]) and shows which integers were found in the input
+  
+
+The assignment explicitly said to add methods on the validator class, hence they are not marked @classmethod
